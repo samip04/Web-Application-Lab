@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Profile</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body bgcolor="lightblue">
+
+    <header>
+        <h1 id="top">Samip Sapkota</h1>
+        <p>Computer Science Student</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#education">Education</a> |
+        <a href="#interests">Interests</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="samip.jpg" alt="My Photo" width="150">
+
+            <p>
+                Hello! I am Samip Sapkota.
+                I am a computer science student from Kathmandu.
+                I like learning new things and working with computers.
+            </p>
+
+            <p>
+                Visit <a href="https://www.w3schools.com/"
+                target="_blank" rel="noopener">W3Schools</a>
+                to learn HTML.
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Bachelor</td>
+                        <td>College</td>
+                        <td>Running</td>
+                    </tr>
+
+                    <tr>
+                        <td>+2</td>
+                        <td>Higher Secondary School</td>
+                        <td>2024</td>
+                    </tr>
+
+                    <tr>
+                        <td>SEE</td>
+                        <td>Secondary School</td>
+                        <td>2022</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="interests">
+            <h2>My Interests and Goals</h2>
+
+            <h3>My Hobbies</h3>
+
+            <ul>
+                <li>Playing football</li>
+                <li>Listening to music</li>
+                <li>Learning coding</li>
+                <li>Reading books</li>
+            </ul>
+
+            <h3>My Goals</h3>
+
+            <ol>
+                <li>Learn HTML</li>
+                <li>Learn JavaScript</li>
+                <li>Complete my assignment</li>
+            </ol>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form method="post">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="full_name" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email_addr" required>
+                <br><br>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone_num"
+                pattern="[0-9]{10}" required>
+                <br><br>
+
+                <fieldset>
+                    <legend>Gender</legend>
+
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <br>
+
+                <label for="program">Program:</label>
+
+                <select id="program" name="prog_choice" required>
+                    <option value="">-- Select --</option>
+                    <option>BSc CSIT</option>
+                    <option>BCA</option>
+                    <option>Computer Engineering</option>
+                </select>
+
+                <br><br>
+
+                <fieldset>
+                    <legend>Interests</legend>
+
+                    <input type="checkbox" id="web" name="interest_web" value="Web">
+                    <label for="web">Web Development</label>
+
+                    <input type="checkbox" id="ai" name="interest_ai" value="AI">
+                    <label for="ai">AI</label>
+
+                    <input type="checkbox" id="net" name="interest_net" value="Network">
+                    <label for="net">Networks</label>
+                </fieldset>
+
+                <br>
+
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="user_msg" rows="4" cols="30"></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Send">
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made by Samip Sapkota</p>
+        <a href="#top">Back to top</a>
+    </footer>
+
+</body>
+</html>
