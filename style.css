@@ -34,9 +34,9 @@ header p {
 /* Navigation */
 nav {
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
     background-color: #795548;
     padding: 12px;
 }
@@ -54,6 +54,7 @@ nav a:hover {
 
 /* Main content */
 main {
+    width: 100%;
     max-width: 900px;
     margin: 0 auto;
     padding: 20px;
@@ -63,9 +64,25 @@ section {
     margin-bottom: 30px;
 }
 
-section img {
+/* About section */
+.about {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 18px;
+}
+
+.about img {
+    display: block;
+    width: 200px;
+    max-width: 100%;
+    height: auto;
     border-radius: 5px;
     border: 3px solid #795548;
+}
+
+.about-text {
+    width: 100%;
 }
 
 /* Education table */
@@ -91,6 +108,24 @@ li {
     margin-bottom: 5px;
 }
 
+/* Project cards */
+.project-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.project-card {
+    background-color: #fffaf2;
+    border: 1px solid #bcaaa4;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.project-card h3 {
+    margin-top: 0;
+}
+
 /* Contact form */
 form {
     background-color: #fffaf2;
@@ -109,7 +144,9 @@ form input[type="email"],
 form input[type="tel"],
 form textarea,
 form select {
+    display: block;
     width: 100%;
+    max-width: 100%;
     padding: 8px;
     border: 1px solid #a1887f;
     border-radius: 4px;
@@ -142,6 +179,7 @@ legend {
 
 /* Submit button */
 input[type="submit"] {
+    display: block;
     width: auto;
     margin-top: 14px;
     padding: 10px 22px;
@@ -171,4 +209,23 @@ footer a {
 
 footer a:hover {
     text-decoration: underline;
+}
+
+/* Responsive design */
+@media (min-width: 768px) {
+
+    nav {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .about {
+        grid-template-columns: 200px 1fr;
+        align-items: center;
+        justify-items: stretch;
+    }
+
+    .project-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
