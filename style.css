@@ -1,0 +1,224 @@
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f5e6d3;
+    color: #3e2723;
+}
+
+h1, h2, h3 {
+    color: #5d4037;
+}
+
+/* Header */
+header {
+    background-color: #3e2723;
+    color: white;
+}
+
+header h1 {
+    color: #fff8e7;
+}
+
+header p {
+    color: #e6c9a8;
+}
+
+/* Navigation */
+nav .nav-link {
+    color: white;
+}
+
+nav .nav-link:hover {
+    background-color: #795548;
+    color: white;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+}
+
+/* Sections and Cards */
+section.card,
+article.card {
+    background-color: #fffaf2;
+    border: 1px solid #bcaaa4;
+}
+
+.card-header {
+    background-color: #795548;
+    color: white;
+}
+
+.card-header h2 {
+    color: white;
+}
+
+.card-body {
+    color: #3e2723;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 200px;
+    height: auto;
+    border: 3px solid #795548;
+}
+
+/* Skills */
+#skill-list li {
+    margin-bottom: 5px;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #6d4c41;
+    border-color: #6d4c41;
+}
+
+.btn-primary:hover {
+    background-color: #3e2723;
+    border-color: #3e2723;
+}
+
+/* Forms */
+.form-control {
+    border: 1px solid #a1887f;
+}
+
+.form-control:focus {
+    border-color: #795548;
+    box-shadow: 0 0 0 0.2rem rgba(121, 85, 72, 0.2);
+}
+
+/* Links */
+a {
+    color: #795548;
+}
+
+/* Footer */
+footer {
+    background-color: #3e2723;
+    color: #fff8e7;
+}
+
+footer a {
+    color: #e6c9a8;
+}
+
+/* DARK MODE */
+body.dark {
+    background-color: #121212 !important;
+    color: white !important;
+}
+
+/* Entire Page */
+body.dark main,
+body.dark .container,
+body.dark .container-fluid {
+    background-color: #121212;
+}
+
+/* Headings and Text */
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark p,
+body.dark label,
+body.dark li,
+body.dark .card-body {
+    color: white;
+}
+
+/* Header and Footer */
+body.dark header,
+body.dark footer {
+    background-color: #181818 !important;
+}
+
+/* Cards */
+body.dark section.card,
+body.dark article.card,
+body.dark .card {
+    background-color: #252525 !important;
+    border-color: #444 !important;
+    color: white !important;
+}
+
+body.dark .card-header {
+    background-color: #333 !important;
+    color: white;
+    border-color: #444;
+}
+
+body.dark .card-header h2 {
+    color: white;
+}
+
+/* Navigation */
+body.dark nav .nav-link {
+    color: white;
+}
+
+body.dark nav .nav-link:hover {
+    background-color: #444;
+}
+
+/* Forms */
+body.dark .form-control {
+    background-color: #333 !important;
+    color: white !important;
+    border-color: #666;
+}
+
+body.dark .form-control::placeholder {
+    color: #ccc;
+}
+
+body.dark .form-control:focus {
+    background-color: #333 !important;
+    color: white !important;
+}
+
+/* Buttons */
+body.dark .btn-primary {
+    background-color: #795548;
+    border-color: #795548;
+    color: white;
+}
+
+/* Links */
+body.dark a {
+    color: #e6c9a8;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    header {
+        padding: 20px 10px !important;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav .nav {
+        gap: 2px !important;
+    }
+
+    nav .nav-link {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    .profile-img {
+        width: 160px;
+    }
+}
